@@ -5,22 +5,17 @@ status: not-started
 ---
 
 ## Structured Embouchure
+
 - firm vs tense
 - lips should direct the air: air stream goes straight/forward (not up or down)
 - whistling embouchure
 - pronounce sound Ü
 
+- the three directions that facial muscles act in.
 
-| Enough Shaping  | Too much shaping   |
-|---|---|
-| ![enough shaping](./good.gif) |  ![too much shaping](./too-much.gif) |
-
-
-
-
-
-
-
+| Enough Shaping                | Too much shaping                    |
+| ----------------------------- | ----------------------------------- |
+| ![enough shaping](./good.gif) | ![too much shaping](./too-much.gif) |
 
 ## Other ideas
 

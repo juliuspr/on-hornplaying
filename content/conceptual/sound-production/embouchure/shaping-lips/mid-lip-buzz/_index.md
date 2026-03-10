@@ -1,7 +1,9 @@
 ---
-title: Consistent buzzing-line
+title: Consistent buzz-line
 status: in-progress
 ---
+
+> ... it is very important that we never allow the bottom lip to go behind the top lip. Ian Bousfield, Unlocking the Trombone Code, p. 18
 
 Buzz can be produced with three distinct "settings":
 
